@@ -1,5 +1,7 @@
 use std::env;
 
+mod day1_input;
+
 macro_rules! modules {
     ($($name:ident),* $(,)?) => {
         $(mod $name;)*
