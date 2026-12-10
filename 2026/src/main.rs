@@ -2,6 +2,7 @@ use std::env;
 
 mod day1_input;
 mod day2_input;
+mod day3_input;
 
 macro_rules! modules {
     ($($name:ident),* $(,)?) => {
@@ -16,7 +17,7 @@ macro_rules! modules {
     };
 }
 
-modules!(day1, day2);
+modules!(day1, day2, day3);
 
 fn main() {
     let mut files: Vec<_> = env::args().collect();
