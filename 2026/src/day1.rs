@@ -11,11 +11,9 @@ pub fn run() {
     let formatted = get_formatted(values);
 
     let res_1 = get_most_common(&formatted);
-
     println!("res_1: {:?}", res_1);
 
     let res_2 = get_least_common(&formatted);
-
     println!("res_2: {:?}", res_2);
 }
 
@@ -45,7 +43,6 @@ fn get_least_common(formatted: &Formatted) -> i32 {
                 return acc;
             }
 
-            println!("acc first: {:?}", acc);
             if *num.1 < acc[0].1 {
                 acc[0] = (num.0, *num.1);
                 acc.sort_by_key(|a| Reverse(a.1));
@@ -68,7 +65,6 @@ fn get_most_common(formatted: &Formatted) -> i32 {
                 return acc;
             }
 
-            println!("acc first: {:?}", acc);
             if *num.1 > acc[0].1 {
                 acc[0] = (num.0, *num.1);
                 acc.sort_by_key(|a| a.1);
